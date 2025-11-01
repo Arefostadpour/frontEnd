@@ -1,0 +1,1231 @@
+body{
+    font-size: 16px;
+    margin: 0px ;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    direction: rtl;
+    display: flex;
+    width: 100%;
+    height: 70px;
+}
+header nav .head_right img{
+    direction: rtl;
+    padding: 5px 10px;
+    height: 40px;
+    margin-top: 10px;
+}
+header nav .head_right .search{
+    position: relative;
+    right: 150px;
+    font-family: "Material Icons" !important;
+    color: rgba(120, 128, 132, 0.24);
+    width: 400px;
+    height: 40px;
+    border-radius: 4px;
+    border:1px solid rgba(120, 128, 132, 0.24);
+    background-color: rgba(120, 128, 132, 0.24);
+}
+header nav .head_right .material-icons{
+    position: absolute;
+    top: 30px;
+    bottom: 40px;
+    right: 380px;
+    font-family: "Material Icons" !important;
+    color: rgba(120, 128, 132, 0.24);
+    width: 30px;
+    height: 40px;
+    border-radius: 4px;
+}
+header nav .head_left .Notification{
+    position: absolute;
+    top: 30px;
+    top: 23px;
+    right: 1180px;
+    text-align: center;
+    /*font-family: "Material Icons" !important;*/
+    text-decoration: none;
+}
+header nav .head_left .login{
+    line-height: 30px;
+    /*display: flex;*/
+    padding: 10px 15px;
+    margin: 6px;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    font-size: 1em;
+    align-items: center;
+    position: relative;
+    bottom: 40px;
+    right: 1250px;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    /*line-height: 20px;*/
+}
+header nav .head_left .material-icons:not(.Notification) {
+    position: relative;
+    top: 9px;
+    bottom: 40px;
+    width: 50px;
+    height: 11px;
+    /*line-height: 20px;*/
+    text-align: center;
+    font-family: "Material Icons" !important;
+    color: black;
+    font-size: 1.5em;
+}
+header nav .head_left .store{
+    position: absolute;
+    top: 20px;
+    right: 1450px;
+    color: black;
+    cursor: pointer;
+}
+header nav .content a{
+    color: black;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(120, 128, 132, 0.24);
+    text-align: center;
+    font-size: medium;
+    line-height: 5px;
+    margin: 7px;
+}
+header nav .content a:hover{
+    border-bottom: 1px solid rgba(255, 0, 0, 0.96);
+    animation-name: fadeIn2;
+    animation-delay: 5s;
+    animation: fadeIn2 5s;
+
+}
+header nav .content .location{
+    position: absolute;
+    width: 200px;
+    height: 40px;
+    left: 30px;
+    top: 75px;
+    /*margin: 5px 5px;*/
+    /*padding: 5px 5px;*/
+    color: rgb(239, 168, 0);
+    line-height: 10px;
+    /*border: 2px solid rgba(241, 173, 87, 0.5);*/
+    background-color: rgb(234, 211, 158);
+    border-radius: 35px;
+}
+header nav .content .line{
+    background-color: black;
+    width: 1800px;
+    height: 1px;
+}
+main .story{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 1450px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+}
+main .story2{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 1350px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+}
+main .story3{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 1250px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+}
+main .story4{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 1150px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+}
+main .story5{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 1050px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+}
+main .story6{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 950px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+}
+main .story7{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 850px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+
+}
+main .story8{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 750px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+
+}
+main .story9{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 650px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+
+}
+main .story10{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 550px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+
+}
+main .story11{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 450px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+
+}
+main .story12{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 350px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+
+}
+main .story13{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 250px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+
+}
+main .story14{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 150px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+
+}
+main .story15{
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 50px;
+    border-bottom:3px solid #5730fa;
+    border-right:3px solid #2ef2fa;
+    border-left:3px solid #1c99bf;
+    border-top:3px solid #144142;
+    cursor: pointer;
+
+}
+.slider{
+    position: relative;
+    font-size: 1em;
+}
+.slider .slides .item{
+    position: relative;
+    display: none;
+}
+.slider .slides .item img{
+    width: 100%;
+
+}
+.slider .slides .item span{
+    position: absolute;
+    color:white;
+    z-index: 1;
+    right:10%;
+    top:40%;
+    font-size: 1.5em;
+}
+.slider .slides .active{
+    display: block;
+    animation-name:fadIn;
+    animation-duration:2s;
+    animation: fadeIn 2s;
+}
+.slider .buttons{
+    width: 10%;
+    position: absolute;
+    bottom: 50px;
+    left:700px;
+    z-index: 1;
+}
+.slider .buttons i{
+    font-family: 'Material Icons' !important;
+    color: white;
+    margin: 5px;
+    cursor: pointer;
+}
+.slider .buttons i:hover{
+    color: rgba(255, 255, 255, 0.29);
+}
+main .icone{
+    background-color: #144142;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 1250px;
+    border-bottom:1px solid #144142;
+    border-right:1px solid #144142;
+    border-left:1px solid #144142;
+    border-top:1px solid #144142;
+    cursor: pointer;
+    color: white;
+
+}
+main .icone2{
+    background-color: #eb1843;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 1090px;
+    border-bottom:1px solid #eb1843;
+    border-right:1px solid #eb1843;
+    border-left:1px solid #eb1843;
+    border-top:1px solid #eb1843;
+    cursor: pointer;
+    color: white;
+
+}
+main .icone3{
+    background-color: #275ca9;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 930px;
+    border-bottom:1px solid #275ca9;
+    border-right:1px solid #275ca9;
+    border-left:1px solid #275ca9;
+    border-top:1px solid #275ca9;
+    cursor: pointer;
+    color: white;
+
+}
+main .icone4{
+    background-color: #430e28;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 770px;
+    border-bottom:1px solid #430e28;
+    border-right:1px solid #430e28;
+    border-left:1px solid #430e28;
+    border-top:1px solid #430e28;
+    cursor: pointer;
+    color: white;
+
+}
+main .icone5{
+    background-color: #eb1843;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 620px;
+    border-bottom:1px solid #eb1843;
+    border-right:1px solid #eb1843;
+    border-left:1px solid #eb1843;
+    border-top:1px solid #eb1843;
+    cursor: pointer;
+    color: white;
+
+}
+main .icone6{
+    background-color: #e4283f;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 450px;
+    border-bottom:1px solid #e4283f;
+    border-right:1px solid #e4283f;
+    border-left:1px solid #e4283f;
+    border-top:1px solid #e4283f;
+    cursor: pointer;
+    color: white;
+
+}
+main .icone7{
+    background-color: #a53488;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 280px;
+    border-bottom:1px solid #a53488;
+    border-right:1px solid  #a53488;
+    border-left:1px solid  #a53488;
+    border-top:1px solid  #a53488;
+    cursor: pointer;
+    color: white;
+}
+main .icone8{
+    background-color: rgba(216, 210, 210, 0.78);
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    position: absolute;
+    left: 130px;
+    border-bottom:1px solid rgba(216, 210, 210, 0.78);
+    border-right:1px solid rgba(216, 210, 210, 0.78);
+    border-left:1px solid rgba(216, 210, 210, 0.78);
+    border-top:1px solid rgba(216, 210, 210, 0.78);
+    cursor: pointer;
+    color: white;
+}
+main .icons_Down i{
+    position: relative;
+    top: 22px;
+    left: 21px;
+    font-size: x-large;
+}
+main .icons_Down h5{
+    z-index: 1;
+    color: black;
+    position: relative;
+    top: 48px;
+    left: 8px;
+}
+main .icons_Down span{
+    z-index: 1;
+    color: black;
+    position: relative;
+    top: 48px;
+    left: 15px;
+}
+main .border .icon_1{
+    background-color: #144142;
+    width: 1120px;
+    height: 300px;
+    border-radius: 15px;
+    border-bottom:1px solid #144142;
+    border-right:1px solid #144142;
+    border-left:1px solid #144142;
+    border-top:1px solid #144142;
+    color: white;
+    position: relative;
+    top: 45px;
+    left: 150px;
+}
+main .border .icon_1  .box1 .img_rt{
+    position: relative;
+    top: 10px;
+    left: 750px;
+    width: 170px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    display: inline;
+    cursor: pointer;
+}
+main .border .icon_1  .box2 .img_rt{
+    position: relative;
+    bottom: 270px;
+    left: 570px;
+    width: 170px;
+    /*border-radius: 11px;*/
+    display: inline;
+    cursor: pointer;
+}
+main .border .icon_1  .box3 .img_rt{
+    position: relative;
+    bottom: 548px;
+    left: 390px;
+    width: 170px;
+    /*border-radius: 11px;*/
+    display: inline;
+    cursor: pointer;
+}
+main .border .icon_1  .box4 .img_rt{
+    position: relative;
+    bottom: 825px;
+    left: 210px;
+    width: 170px;
+    /*border-radius: 11px;*/
+    display: inline;
+    cursor: pointer;
+}
+main .border .icon_1  .box5 .img_rt{
+    position: relative;
+    bottom: 1104px;
+    left: 30px;
+    width: 170px;
+    border-left:1px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    display: inline;
+    cursor: pointer;
+}
+main .border .icon_1  .box6 .img_rt{
+    position: relative;
+    bottom: 1380px;
+    left: 930px;
+    /*background-color: black;*/
+    width: 170px;
+    border-left:1px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    display: inline;
+}
+main .pic .pic2{
+    background-color: white;
+}
+main .pic .pic2 .pict_1{
+    width: 300px;
+    height: 250px;
+    /*position: relative;*/
+    /*left: 10px;*/
+    margin-left: 100px;
+    border-radius: 36px;
+}
+main .pic .pic2 .pict_2{
+    width: 300px;
+    height: 250px;
+    position: relative;
+    margin-left: 10px;
+    border-radius: 36px;
+
+
+}
+main .pic .pic2 .pict_3{
+    width: 300px;
+    height: 250px;
+    position: relative;
+    margin-left: 10px;
+    border-radius: 36px;
+
+
+}
+main .pic .pic2 .pict_4{
+    width: 300px;
+    height: 250px;
+    position: relative;
+    margin-left: 10px;
+    border-radius: 36px;
+
+
+}
+main .pic .pic2 .pict_5{
+    margin-left: 120px;
+    width: 1200px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+main .h3_text{
+    margin-left: 650px;
+}
+main .icon{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon2{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 100px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon3{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 200px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon4{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 300px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon5{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 400px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon6{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 500px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon7{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+     color: white;
+     width: 70px;
+     height: 70px;
+     border-radius: 35px;
+     margin-left: 600px;
+     margin-top:-70px;
+     direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+ }
+main .icon8{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 700px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon9{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 800px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon10{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 900px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon11{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 1000px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon12{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 1100px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon13{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 1200px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon14{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 1300px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon15{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 1400px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon16{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    /*margin-left: 100px;*/
+    margin-top:-10px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon17{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 100px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon18{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 200px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+main .icon19{
+    /*background-color: rgba(61, 67, 78, 0.37);*/
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+    margin-left: 300px;
+    margin-top:-70px;
+    direction: rtl;
+    /*border: 2px solid rgba(61, 67, 78, 0.37);*/
+}
+/*ph*/
+main .icon .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-left: 150px;
+    margin-top:-10px;
+    cursor: pointer;
+}
+main .icon2 .ph1{
+    width: 130px;
+    height: 130px;
+    /*padding-top: 20px;*/
+    margin-right: -110px;
+    margin-top:-10px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    cursor: pointer;
+}
+main .icon3 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: -140px;
+    margin-top:-10px;
+    cursor: pointer;
+}
+main .icon4 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: -180px;
+    margin-top:-10px;
+    cursor: pointer;
+}
+main .icon5 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: -220px;
+    margin-top:-10px;
+    cursor: pointer;
+}
+main .icon6 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: -260px;
+    margin-top:-10px;
+    cursor: pointer;
+}
+main .icon7 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: -300px;
+    margin-top:-10px;
+    cursor: pointer;
+}
+main .icon8 .ph1 {
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: -340px;
+    margin-top:-10px;
+    cursor: pointer;
+}
+/*main .icon9 .ph1{*/
+/*    width: 130px;*/
+/*    height: 130px;*/
+/*    !*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*!*/
+/*    margin-right: -450px;*/
+/*    margin-top:-10px;*/
+/*}*/
+main .icon10 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: -280px;
+    margin-top:-10px;
+    cursor: pointer;
+}
+main .icon11 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: -180px;
+    margin-top: 120px;
+    cursor: pointer;
+}
+main .icon12 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: 350px;
+    margin-top:120px;
+    /*z-index: 1;*/
+    cursor: pointer;
+}
+/*main .icon13 .ph1{*/
+/*    width: 130px;*/
+/*    height: 130px;*/
+/*    !*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*!*/
+/*    margin-right: 580px;*/
+/*    margin-top:120px;*/
+/*}*/
+main .icon14 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: 400px;
+    margin-top:120px;
+    cursor: pointer;
+}
+main .icon15 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: 350px;
+    margin-top:120px;
+    cursor: pointer;
+}
+main .icon16 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: -210px;
+    margin-top:-10px;
+    cursor: pointer;
+}
+main .icon17 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: -240px;
+    margin-top:-10px;
+    cursor: pointer;
+}
+main .icon18 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: -270px;
+    margin-top:-10px;
+    cursor: pointer;
+}
+main .icon19 .ph1{
+    width: 130px;
+    height: 130px;
+    /*box-shadow: 6px 6px 6px rgba(8, 8, 8, 0.57);*/
+    margin-right: -310px;
+    margin-top:-10px;
+    cursor: pointer;
+}
+main .photos img{
+    margin: auto;
+    border-radius: 30px;
+    width: 600px;
+}
+main .photos #baner3{
+    margin-right: 40px;
+    width: 610px;
+    border-radius: 35px;
+}
+main .photos{
+    align-items: center;
+    /*background-color: #2ef2fa;*/
+    margin: 130px;
+    margin-top: 50px;
+}
+.text1{
+    border: 1px solid rgba(61, 61, 68, 0.86);
+}
+.text1 h1{
+    text-align: center;
+}
+.text1 i{
+    color: #f3c600;
+}
+.tbl1 img{
+    /*margin: ;*/
+    margin-top: 20px;
+    width: 110px;
+    height: 110px;
+    cursor: pointer;
+}
+.tblNew span{
+    font-size: x-large;
+    margin-left: 350px;
+}
+.tblNew p{
+    font-size: medium;
+    margin-left: 400px;
+}
+.tblNew .lap1{
+    /*border-right: 1px solid rgba(61, 61, 68, 0.86);*/
+    margin-left: 100px;
+    width: 200px;
+    cursor: pointer;
+}
+.tblNew .lap2{
+    border-left: 1px solid rgba(61, 61, 68, 0.86);
+    /*margin-left: 100px;*/
+    width: 200px;
+    cursor: pointer;
+}
+.tblNew .lap3{
+    border-top:1px solid rgba(61, 61, 68, 0.86);
+    /*border-right:1px solid rgba(61, 61, 68, 0.86);*/
+    margin-left: 100px;
+    width: 200px;
+    cursor: pointer;
+    /*height: 300px;*/
+}
+.tblNew .lap4{
+    border-top:1px solid rgba(61, 61, 68, 0.86);
+    border-left:1px solid rgba(61, 61, 68, 0.86);
+    /*margin-left: 100px;*/
+    width: 200px;
+    cursor: pointer;
+    /*height: 300px;*/
+}
+.tbl_new{
+    direction: rtl;
+    border: 1px solid rgba(61, 61, 68, 0.86);
+    /*align-items: center;*/
+    margin: 20px;
+    /*border-radius: 50px;*/
+    /*border-radius: 30px;*/
+}
+.tbl_new .photos_1{
+    width: 180px;
+    height: 170px;
+    /*box-shadow: 3px 3px 8px rgba(61, 61, 68, 0.86);*/
+    cursor: pointer;
+    /*box-shadow: 1px 1px 1px rgba(61, 61, 68, 0.86);*/
+    border-radius: 5px;
+}
+table, th, td{
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-collapse: collapse;
+    padding: 2px;
+    border-radius: 30px;
+}
+.tbl_new .h_3s{
+    text-align: center;
+    padding: 5px;
+    color: rgba(24, 198, 198, 0.8);
+    cursor: pointer;
+}
+.tbl_new i{
+    color: rgba(24, 198, 198, 0.8);
+}
+.tbl_2{
+    /*border: 1px solid rgba(61, 61, 68, 0.86);*/
+    cursor: pointer;
+}
+.tbl_2 h2{
+    margin-left: 680px;
+}
+.tbl_2 .lab{
+    width: 1490px;
+    height: 550px;
+}
+.tbl_2{
+    margin: 40px;
+    border: 1px solid rgba(61, 61, 68, 0.86);
+    border-radius: 30px;
+}
+.tbl_3{
+    border: 1px solid rgba(61, 61, 68, 0.86);
+    border-radius: 30px;
+}
+.tbl_3 h2{
+    text-align: center;
+}
+.tbl_3 img{
+    margin-left: 70px;
+    padding: 5px;
+}
+.gal_1 h3{
+    margin: 50px;
+    text-align: right;
+}
+.gal_1 img{
+    border: 1px solid rgba(61, 61, 68, 0.86);
+    border-radius: 10px;
+    width: 300px;
+    height: 300px;
+    margin-left: 60px;
+}
+hr{
+    background-color:rgba(61, 61, 68, 0.86);
+}
+.footer img{
+    position: absolute;
+    /*bottom: 30px;*/
+    right: 10px ;
+    background-color: white;
+}
+.footer a{
+    text-decoration: none;
+    color: rgba(61, 61, 68, 0.86);
+    border: 1px solid rgba(61, 61, 68, 0.86);
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+}
+.footer p {
+    padding: 20px;
+    margin-left: 20px;
+    text-align: right;
+}
+.footer .box_1 .box{
+    width: 80px;
+    height: 84px;
+    position: relative;
+    left: 1150px;
+    /*bottom: 10px;*/
+    /*background-color: white;*/
+}
+.footer .box_2 .box{
+    width: 80px;
+    height: 84px;
+    position: relative;
+    left: 920px;
+    top: -150px;
+    /*background-color: white;*/
+}
+.footer .box_3 .box{
+    width: 80px;
+    height: 84px;
+    position: relative;
+    left: 700px;
+    top: -290px;
+    /*background-color: white;*/
+}
+.footer .box_4 .box{
+    width: 80px;
+    height: 84px;
+    position: relative;
+    left: 450px;
+    top: -430px;
+    /*background-color: white;*/
+}
+.footer .box_5 .box{
+    width: 80px;
+    height: 84px;
+    position: relative;
+    left: 250px;
+    top: -580px;
+    /*background-color: white;*/
+}
+.footer .box_1 p{
+    /*width: 80px;*/
+    /*height: 84px;*/
+    position: relative;
+    right: 1150px;
+    bottom: 10px;
+    /*background-color: white;*/
+}
+.footer .box_2 p{
+    /*width: 80px;*/
+    /*height: 84px;*/
+    position: relative;
+    right: 920px;
+    top: -160px;
+    /*background-color: white;*/
+}
+.footer .box_3 p{
+    /*width: 80px;*/
+    /*height: 84px;*/
+    position: relative;
+    right: 700px;
+    top: -310px;
+    /*background-color: white;*/
+}
+.footer .box_4 p{
+    /*width: 80px;*/
+    /*height: 84px;*/
+    position: relative;
+    right: 450px;
+    top: -450px;
+    /*background-color: white;*/
+}
+.footer .box_5 p{
+    /*width: 80px;*/
+    /*height: 84px;*/
+    position: relative;
+    right: 250px;
+    top: -590px;
+    /*background-color: white;*/
+}
+h1{
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    border-radius: 1px;
+}
